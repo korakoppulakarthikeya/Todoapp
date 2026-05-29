@@ -1,0 +1,57 @@
+.footer{
+  width:100%;
+  padding:20px;
+  text-align:center;
+
+  background:linear-gradient(
+    270deg,
+    #ff6b6b,
+    #feca57,
+    #48dbfb,
+    #1dd1a1,
+    #5f27cd,
+    #ff9ff3
+  );
+
+  background-size:400% 400%;
+  animation:footerGradient 10s ease infinite;
+
+  color:white;
+  font-size:16px;
+  font-weight:600;
+
+  backdrop-filter:blur(12px);
+
+  box-shadow:0 -5px 20px rgba(0,0,0,.2);
+
+  margin-top:30px;
+
+  transition:all .4s ease;
+}
+
+.footer:hover{
+  transform:translateY(-3px);
+
+  box-shadow:
+    0 0 20px rgba(255,255,255,.5),
+    0 0 30px rgba(72,219,251,.5);
+}
+
+.footer p{
+  animation:pulseText 2s ease-in-out infinite;
+}
+
+@keyframes footerGradient{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+@keyframes pulseText{
+  0%,100%{
+    transform:scale(1);
+  }
+  50%{
+    transform:scale(1.05);
+  }
+}

@@ -1,0 +1,69 @@
+.todo-form{
+  display:flex;
+  gap:12px;
+  margin-bottom:25px;
+}
+
+.todo-form input{
+  flex:1;
+  padding:15px;
+  border:2px solid transparent;
+  border-radius:15px;
+  outline:none;
+  font-size:16px;
+  background:rgba(255,255,255,.9);
+  transition:all .4s ease;
+  box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.todo-form input:focus{
+  border-color:#00e5ff;
+  transform:scale(1.02);
+  box-shadow:
+    0 0 10px #00e5ff,
+    0 0 20px #00e5ff;
+}
+
+.todo-form button{
+  padding:15px 24px;
+  border:none;
+  border-radius:15px;
+  background:linear-gradient(
+    135deg,
+    #ff6b6b,
+    #feca57,
+    #48dbfb,
+    #1dd1a1
+  );
+  background-size:300% 300%;
+  animation:buttonGlow 5s ease infinite;
+  color:white;
+  font-size:16px;
+  font-weight:700;
+  cursor:pointer;
+  transition:.3s;
+  box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.todo-form button:hover{
+  transform:translateY(-4px) scale(1.08);
+  box-shadow:
+    0 0 15px #48dbfb,
+    0 0 25px #ff6b6b;
+}
+
+.todo-form button:active{
+  transform:scale(.95);
+}
+
+@keyframes buttonGlow{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+@media(max-width:600px){
+  .todo-form{
+    flex-direction:column;
+  }
+}
